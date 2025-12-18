@@ -1,6 +1,6 @@
-# Átrio — Accessibility Audit Framework (Portfolio Demo)
+# Átrio — Accessibility Scanner (Portfolio Demo)
 
-Átrio é um framework de auditoria de acessibilidade digital baseado nas diretrizes **WCAG**.
+Átrio é um scanner de auditoria de acessibilidade digital baseado nas diretrizes **WCAG**.
 
 Este repositório apresenta uma **versão demonstrativa do processo, da arquitetura e da lógica de análise**
 utilizada em auditorias profissionais de acessibilidade, com foco em garantir que produtos digitais tenham

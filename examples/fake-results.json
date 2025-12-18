@@ -1,0 +1,21 @@
+{
+    "summary": {
+        "critical": 2,
+        "moderate": 3,
+        "minor": 1
+    },
+    "issues": [
+        {
+            "rule": "WCAG 1.3.1",
+            "issue": "Hierarquia incorreta de headings",
+            "impact": "Leitores de tela",
+            "severity": "moderate"
+        },
+        {
+            "rule": "WCAG 2.4.7",
+            "issue": "Foco visível inexistente",
+            "impact": "Navegação por teclado",
+            "severity": "critical"
+        }
+    ]
+}
